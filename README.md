@@ -74,4 +74,4 @@ class MaRegle(DetectionRule):
         if condition_anormale:
             return Alert(...)
         return None
-```
+```# warden-soc
