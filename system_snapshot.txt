@@ -1,0 +1,60 @@
+
+=== Snapshot Systeme [2026-01-03 16:48:03] ===
+CPU: 1.3%
+Mémoire: 22.3% (Disponible: 12276.59 MB)
+Disque: 13.9% (Libre: 765.53 GB)
+Réseau: Envoyé=2793205 octets, Reçu=26153317 octets
+Top Processus: 10 processus surveillés
+
+
+=== Top Processus Détaillés ===
+
+1. codium (PID: 3195)
+   Utilisateur: stark
+   CPU: 6.1%
+   Mémoire: 1.80%
+
+2. Isolated Web Co (PID: 2486)
+   Utilisateur: stark
+   CPU: 1.9%
+   Mémoire: 3.44%
+
+3. codium (PID: 3152)
+   Utilisateur: stark
+   CPU: 1.9%
+   Mémoire: 1.31%
+
+4. kwin_wayland (PID: 1011)
+   Utilisateur: stark
+   CPU: 1.2%
+   Mémoire: 1.23%
+
+5. codium (PID: 3120)
+   Utilisateur: stark
+   CPU: 0.7%
+   Mémoire: 1.19%
+
+6. Xwayland (PID: 1080)
+   Utilisateur: stark
+   CPU: 0.6%
+   Mémoire: 0.43%
+
+7. firefox (PID: 1761)
+   Utilisateur: stark
+   CPU: 0.6%
+   Mémoire: 4.05%
+
+8. codium (PID: 3212)
+   Utilisateur: stark
+   CPU: 0.6%
+   Mémoire: 0.76%
+
+9. irq/51-DELL08B9:00 (PID: 365)
+   Utilisateur: root
+   CPU: 0.2%
+   Mémoire: 0.00%
+
+10. containerd (PID: 538)
+   Utilisateur: root
+   CPU: 0.1%
+   Mémoire: 0.29%

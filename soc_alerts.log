@@ -1,0 +1,120 @@
+
+================================================================================
+[CRITICAL] Suspicious Process Detection
+Timestamp: 2026-01-03 16:47:15
+================================================================================
+Description:
+  Processus suspect détecté: kworker/R-sync_wq
+
+Evidence:
+  - process_name: kworker/R-sync_wq
+  - pid: 5
+  - username: root
+  - cpu_usage: 0.0%
+  - memory_usage: 0.0%
+  - reason: Nom de processus suspect
+
+Recommendation:
+  Terminer le processus PID 5 et investiguer son origine.
+================================================================================
+
+
+================================================================================
+[CRITICAL] Suspicious Process Detection
+Timestamp: 2026-01-03 17:10:13
+================================================================================
+Description:
+  Processus suspect détecté: kworker/R-sync_wq
+
+Evidence:
+  - process_name: kworker/R-sync_wq
+  - pid: 5
+  - username: root
+  - cpu_usage: 0.0%
+  - memory_usage: 0.0%
+  - reason: Nom de processus suspect
+
+Recommendation:
+  Terminer le processus PID 5 et investiguer son origine.
+================================================================================
+
+
+================================================================================
+[CRITICAL] Suspicious Process Detection
+Timestamp: 2026-01-03 17:10:49
+================================================================================
+Description:
+  Processus suspect détecté: nmap
+
+Evidence:
+  - process_name: nmap
+  - pid: 4868
+  - username: stark
+  - cpu_usage: 1.5%
+  - memory_usage: 0.088390382948368%
+  - reason: Nom de processus suspect
+
+Recommendation:
+  Terminer le processus PID 4868 et investiguer son origine.
+================================================================================
+
+
+================================================================================
+[CRITICAL] Suspicious Process Detection
+Timestamp: 2026-01-03 17:10:55
+================================================================================
+Description:
+  Processus suspect détecté: nmap
+
+Evidence:
+  - process_name: nmap
+  - pid: 4868
+  - username: stark
+  - cpu_usage: 0.3%
+  - memory_usage: 0.08841510061697773%
+  - reason: Nom de processus suspect
+
+Recommendation:
+  Terminer le processus PID 4868 et investiguer son origine.
+================================================================================
+
+
+================================================================================
+[CRITICAL] Suspicious Process Detection
+Timestamp: 2026-01-03 17:11:01
+================================================================================
+Description:
+  Processus suspect détecté: nmap
+
+Evidence:
+  - process_name: nmap
+  - pid: 4868
+  - username: stark
+  - cpu_usage: 5.6%
+  - memory_usage: 0.08930493668692774%
+  - reason: Nom de processus suspect
+
+Recommendation:
+  Terminer le processus PID 4868 et investiguer son origine.
+================================================================================
+
+
+================================================================================
+[CRITICAL] Suspicious Process Detection
+Timestamp: 2026-01-03 17:11:08
+================================================================================
+Description:
+  Processus suspect détecté: nmap
+
+Evidence:
+  - process_name: nmap
+  - pid: 4868
+  - username: stark
+  - cpu_usage: 5.0%
+  - memory_usage: 0.08930493668692774%
+  - reason: Nom de processus suspect
+
+Recommendation:
+  Terminer le processus PID 4868 et investiguer son origine.
+================================================================================
+
